@@ -8,4 +8,6 @@ glærupakkarnir Vatn, Árnar, Fossar og Skriður og snjóflóð (glærumyndir, t
 - `img/` – glærurnar sem myndir
 - `media/` – upplestrar (m4a) og myndbönd (mp4)
 
+Hlekkir og hátalaratákn á glærunum eru smellanleg. Smellt á glæru opnar glærusýn: ← → fletta, Esc lokar, strjúka til hliðar í síma.
+
 Engin smíði (build) – Netlify birtir rótarmöppuna beint.
