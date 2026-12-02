@@ -1,5 +1,6 @@
 # Tímapróf 4 – RAUN1NÁ05 (lesefni)
 
+- **Vefsíða:** https://timaprof4.netlify.app/
 - **GitHub:** https://github.com/harkanatta/timaprof4
 
 Kyrrstæð vefsíða (`index.html`) með öllu lesefni fyrir Tímapróf 4 í RAUN1NÁ05 Náttúrufræði, haust 2026:
